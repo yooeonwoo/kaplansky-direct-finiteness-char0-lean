@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Kaplansky's Direct Finiteness Theorem in Characteristic Zero in Lean 4"
+authors:
+  - family-names: "Yoo"
+    given-names: "Eonwoo"
+    orcid: "https://orcid.org/0009-0007-9145-8904"
+repository-code: "https://github.com/yooeonwoo/kaplansky-direct-finiteness-char0-lean"
+url: "https://github.com/yooeonwoo/kaplansky-direct-finiteness-char0-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-29"
+identifiers:
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000016&version=1"
+    description: "Palomar registry record PALOMAR-2026-11-29-000016 (version 1)"
+abstract: >-
+  A complete, sorry-free, universe-polymorphic Lean 4 / Mathlib formalization
+  proving Kaplansky's (1969) direct finiteness theorem for group algebras over
+  arbitrary fields of characteristic zero: for any field K with CharZero K and
+  any group G, the group algebra MonoidAlgebra K G is Dedekind-finite (a * b = 1
+  implies b * a = 1). This matches
+  Kaplansky.direct_finiteness_conjecture.variants.char_zero from
+  google-deepmind/formal-conjectures verbatim in namespace, universe
+  polymorphism, and type. Over C, the proof acts by left convolution on l^2(G,
+  C), forms the orthogonal projection E onto the range of the idempotent 1 - b *
+  a, and proves a finite-sum trace commutativity identity using
+  right-translation equivariance to show E(delta_1) = 0 and hence 1 - b * a = 0.
+  For an arbitrary characteristic-zero field K, adjoining the coefficients and
+  an inverse of a nonzero entry of 1 - b * a yields a finitely generated
+  Q-subalgebra specializing into C via Zariski's Lemma and IsAlgClosed.lift.
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "formalized mathematics"
+  - "Kaplansky's direct finiteness conjecture"
+  - "group algebras"
