@@ -1,5 +1,7 @@
 # Kaplansky's Direct Finiteness Theorem in Characteristic Zero in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642430.svg)](https://doi.org/10.5281/zenodo.24642430)
+
 A complete, sorry-free, universe-polymorphic Lean 4 (`v4.35.0-rc2` / Mathlib `v4.35.0-rc2`) formalization of Irving Kaplansky's (1969) direct finiteness theorem for group algebras over fields of characteristic zero:
 
 > **Theorem (`Kaplansky.direct_finiteness_conjecture.variants.char_zero`).**
